@@ -1,0 +1,395 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.navvv{
+    width: 1510px;
+    margin: auto;
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.border{
+    border: 2px solid rgb(0, 255, 0);
+    padding: 5px;
+}
+.kichikbox{
+    height: 50px;
+    width: 132px;
+    background-color: black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    height: 80px;
+    width: 100%;
+}
+.hidr{
+    height: 680px;
+    width: 100%;
+    background-color: black;
+    position: relative;
+    display: flex;
+}
+.kotta{
+    font-size: 70px;
+    color: aliceblue;
+}
+.kichikboxikki{
+    height: 50px;
+    width: 132px;
+    background-color: #46F4DB;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    margin-top: 20px;
+}
+.kichikboxuch{
+    height: 50px;
+    width: 272px;
+    padding: 10px;
+    border-radius: 30px;
+    border: 3px solid #46F4DB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    margin-top: 20px;
+}
+.dic{
+    display: flex;
+    gap: 30px;
+}
+.ortaga{
+    padding-top: 200px;
+    padding-left: 40px;
+}
+.rasimm{
+    position: absolute;
+    left: 610px;
+}
+
+.xxxx{
+    border: 2px solid red;
+    padding: 10px;
+    border-radius: 20px;
+    color: red;
+}
+.live{
+    display: flex;
+    gap: 20px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.kichikll{
+    width: 220px;
+    height: 70px;
+    background-color: #EDEDF2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.boxxxx{
+    width: 300px;
+    height: 170px;
+    background-color: #EDEDF2;
+    border-radius: 20px;
+    padding: 50px;
+    padding-bottom: 20px;
+}
+.boxxxx h1{
+    font-size: 48px;
+}
+.sayz{
+    font-size: 48px;
+}
+.gre{
+    color: #95959D;
+}
+.boxxxxikki{
+    width: 500px;
+    height: 170px;
+    background-color: #000000;
+    border-radius: 20px;
+    padding: 50px;
+    padding-bottom: 20px;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.boxxxxikki h1{
+    font-size: 48px;
+}
+.diss{
+    display: flex;
+    gap: 55px;
+}
+.ona{
+    display: flex;
+
+}
+.klll{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.kichikboxtor{
+    height: 50px;
+    width: 272px;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: #46F4DB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    margin-top: 20px;
+}
+.rasimbox{
+    height: 342px;
+    width: 296px;
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 25px;
+    
+}
+.senttt{
+    padding-left: 40px;
+}
+.text{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    color: aliceblue;
+    font-size: 16px;
+}
+.kok{
+    color: #46F4DB;
+    font-size: 25px;
+}
+.oqi{
+    color: #EDEDF2;
+    font-size: 25px;
+}
+.seri{
+    color: #95959D;
+    font-size: 16px;
+}
+.diii{
+    display: flex;
+    justify-content: space-around;
+}
+.otaa{
+    width: 100%;
+    height: 648px;
+    background-color: #000000;
+    margin-top: 20px;
+}
+.kottro{
+    font-size: 60px;
+    color: #EDEDF2;
+}
+.qora{
+    padding-top: 50px;
+    padding-left: 200px;
+    display: flex;
+    gap: 10px;
+}
+.left{
+    padding-left: 200px;
+    display: flex;
+}
+.border{
+    border: 2px solid red;
+    background-color: red;
+    border-radius: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #EDEDF2;
+}
+.borderiki{
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 20px;
+    border: 2px solid red;
+    color: #EDEDF2;
+    font-size: 22px;
+}
+.diiiss{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 40px;
+}
+.qizil{
+    background-color: #D13130;
+    width: 100%;
+    height: 391px;
+    position: relative;
+}
+.oqq{
+    color: #EDEDF2;
+    padding-left: 200px;
+}
+.kkkk{
+    height: 70px;
+    width:460px ;
+    background-color: #000000;
+    border-radius: 30px;
+    padding-left: 30px;
+    font-size: 22px;
+    color: #EDEDF2;
+    margin-top: 10px;
+    margin-left: 170px;
+}
+.chapp{
+    margin-left: 170px;
+}
+.kichikboxtoq{
+    height: 50px;
+    width: 272px;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: #46F4DB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    margin-top: 20px;
+    margin-left: 170px;
+}
+.caap_bir{
+    position: absolute;
+    left: 650px;
+    bottom: 70px;
+}
+.caap_iki{
+    position: absolute;
+    left: 700px;
+    bottom: 30px;
+}
+.caap_uch{
+    position: absolute;
+    left: 750px;
+    bottom: 0px;
+}
+.caap_tor{
+    position: absolute;
+    left: 950px;
+    bottom: 20px;
+}
+.ser{
+    color: #95959D;
+    width: 624px;
+    height: 70px;
+    border-radius: 30px;
+    border: 2px solid gray;
+    padding-left: 30px;
+    font-size: 22px;
+}
+.dicm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+    margin-top: 10px;
+}
+.font{
+    font-size: 71px;
+    color: #EDEDF2;
+    margin-left: 250px;
+    padding-top: 70px;
+}
+.qoramm{
+    background-color: #000000;
+    width: 100%;
+    height: 870px;
+}
+.lii{
+    width: 500px;
+    height: 174px;
+    background-color: #EDEDF2;
+    display: flex;
+    border-radius: 30px;
+}
+.razzm{
+    font-size: 48px;
+}
+.kichik{
+    font-size: 16px;
+}
+.chaq{
+    padding-left: 30px;
+    padding-top: 40px;
+}
+.dicmm{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.oooo{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 20px;
+}
+.heyd{
+    width: 100%;
+    height: 232px;
+    background-color: #37373E;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.oqqqq{
+    color: aliceblue;
+    font-size: 22px;
+}
+.cc{
+    display: flex;
+    font-size: 16px;
+    align-items: center;
+    gap: 5px;
+    color: aliceblue;
+}
+.padding{
+    padding-top: 50px;
+    padding-left: 190px;
+    
+}
+.top{
+    padding-top: 30px;
+}
+.ohiri{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 50px;
+    background-color: #46F4DB;
+}
+.widdd{
+    width: 100%;
+    height: 28px;
+    text-align: center;
+    padding-top: 5px;
+    color: #EDEDF2;
+    background-color: #000000;
+}
